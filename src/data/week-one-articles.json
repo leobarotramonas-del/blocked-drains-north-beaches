@@ -2326,5 +2326,118 @@
     "image": "/images/blog-w07-09-2-featured.webp",
     "width": 800,
     "height": 1067
+  },
+  {
+    "site": 8,
+    "category": "CCTV drain inspections",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": "blog-content/week-07/balgowlah-sewer-belly.svg",
+    "seoTitle": "Balgowlah Sewer Belly | Can Jetting Fix It?",
+    "description": "A Balgowlah sewer camera shows standing water in a low section? Learn what jetting can clear, what it cannot change and which evidence guides repair.",
+    "imageAlt": "Illustration of standing water in a sagging sewer pipe",
+    "caption": "Illustration: standing water can remain where the pipe has lost its intended fall.",
+    "introduction": "<p>Jetting can remove silt and debris from a Balgowlah sewer belly, but it cannot restore the pipe’s slope if the line has sagged. Ask the camera operator to locate the low section, show how much water remains after cleaning and identify any nearby cracks or offsets. The decision to monitor or repair depends on recurring blockages, pipe condition and access, not one water-filled frame.</p>",
+    "takeaways": [
+      "Use cleaning to reveal the pipe condition and restore flow where possible.",
+      "Record the length and location of persistent standing water.",
+      "Do not call jetting a structural repair for lost fall.",
+      "Compare monitoring and repair using blockage history and access."
+    ],
+    "faqs": [
+      [
+        "What is a sewer belly?",
+        "A low section where water can pool because the pipe has lost fall."
+      ],
+      [
+        "Can jetting lift the pipe?",
+        "No. It clears material but cannot change the pipe’s position."
+      ],
+      [
+        "Why might the camera show water?",
+        "Standing water may reflect a low section or a downstream restriction."
+      ],
+      [
+        "Should the line be cleaned before deciding?",
+        "Often, so the camera can distinguish deposits from pipe shape."
+      ],
+      [
+        "Does every belly require excavation?",
+        "No. Symptoms and condition guide the choice."
+      ],
+      [
+        "Can relining restore the fall?",
+        "A liner generally follows existing geometry; ask how any proposed method addresses the grade."
+      ],
+      [
+        "What if blockages keep returning?",
+        "Document the interval and consider a structural assessment."
+      ],
+      [
+        "How is the location measured?",
+        "The operator uses access points, camera distance and surface references."
+      ],
+      [
+        "Could a downstream blockage cause pooling?",
+        "Yes. The rest of the line should be assessed."
+      ],
+      [
+        "What should a repair quote explain?",
+        "The affected length, method, access, reinstatement and completion checks."
+      ]
+    ],
+    "body": "<h2 id=\"confirm-the-low-section-on-a-complete-camera-run\">Confirm the low section on a complete camera run</h2><p>One submerged camera frame does not establish why the water is there. Ask whether the operator inspected downstream for a restriction and recorded the start and end of the pooled section. The camera should show the pipe after cleaning where safe and feasible, with distance from a known access point. Note whether cracks, root entry or joint movement appear beside the low spot. Those details determine whether the standing water is a symptom of pipe position or another fault.</p><h2 id=\"understand-what-jetting-changes\">Understand what jetting changes</h2><p>High-pressure jetting can move silt, grease and debris so wastewater flows more freely. It can also give the camera a clearer view. It cannot lift a sagging pipe or create a new fall. If the same pool remains after cleaning, the operator should say so. Repeated jetting may be a maintenance choice for some lines, but ask how often blockages have returned and whether a structural repair would be more appropriate.</p><h2 id=\"assess-symptoms-and-urgency\">Assess symptoms and urgency</h2><p>A small stable low spot with no recurring blockage may be monitored, while repeated backups, heavy deposits, damage or movement strengthen the case for repair. Record which fixtures back up, how frequently and whether the problem follows heavy use or rain. Do not assume the pipe is failing simply because the camera is under water for a short distance. Equally, a clear drain on the day of inspection does not erase a documented pattern of recurring blockages.</p><h2 id=\"compare-repair-options-honestly\">Compare repair options honestly</h2><p>A liner generally follows the existing pipe shape; ask a contractor specifically how the proposal would address lost fall. Excavation and regrading may be needed where the slope itself is the defect, but depth, access and nearby services affect the scope. A targeted repair may be different from replacing the entire run. The <a href=\"https://blockeddrainsnorthenbeaches.com.au/services/cctv-drain-inspections\">Balgowlah CCTV drain inspection service</a> can document the defect before any method is quoted.</p><h2 id=\"check-ownership-and-licensed-work\">Check ownership and licensed work</h2><p>If the low section approaches a public connection, identify the actual fault boundary before approving work. <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">Sydney Water’s blockage guidance</a> explains how private and utility responsibility can differ. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> applies to regulated sewer work. Keep surface location and access notes, especially where paving or landscaping would need reinstatement. A quote should include these consequences rather than just a pipe length.</p><h2 id=\"use-after-work-evidence\">Use after-work evidence</h2><p>If the pipe is cleaned, keep footage that shows whether the water pool remains. If it is repaired, ask for a completion camera run showing the new path and connected branches. Record the original fault location, the work performed and any section not inspected. That record helps evaluate whether future standing water is the same issue or a new downstream restriction.</p>",
+    "conclusion": "Jetting may clear a belly, but it cannot correct a sag. Use footage after cleaning and the blockage history to decide whether monitoring or structural repair is warranted.",
+    "ctaAnchor": "Balgowlah CCTV sewer inspection",
+    "ctaTail": "Tell Blocked Drains Northern Beaches how often the line has blocked and whether the pool remains after cleaning.",
+    "check": [
+      "Standing-water decision",
+      "Is the pool still present after cleaning, and has the same section repeatedly blocked?"
+    ],
+    "id": "W07-09-3",
+    "title": "A Balgowlah Sewer Camera Finds a Belly: Can Jetting Fix Standing Water?",
+    "slug": "a-balgowlah-sewer-camera-finds-a-belly-can-jetting-fix-standing-water",
+    "date": "2026-12-07",
+    "updatedDate": "2026-12-07",
+    "indexPath": "/drain-advice",
+    "path": "/drain-advice/a-balgowlah-sewer-camera-finds-a-belly-can-jetting-fix-standing-water",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "confirm-the-low-section-on-a-complete-camera-run",
+        "label": "Confirm the low section on a complete camera run"
+      },
+      {
+        "depth": 2,
+        "id": "understand-what-jetting-changes",
+        "label": "Understand what jetting changes"
+      },
+      {
+        "depth": 2,
+        "id": "assess-symptoms-and-urgency",
+        "label": "Assess symptoms and urgency"
+      },
+      {
+        "depth": 2,
+        "id": "compare-repair-options-honestly",
+        "label": "Compare repair options honestly"
+      },
+      {
+        "depth": 2,
+        "id": "check-ownership-and-licensed-work",
+        "label": "Check ownership and licensed work"
+      },
+      {
+        "depth": 2,
+        "id": "use-after-work-evidence",
+        "label": "Use after-work evidence"
+      }
+    ],
+    "words": 806,
+    "image": "/images/blog-w07-09-3-featured.webp",
+    "width": 960,
+    "height": 600
   }
 ]
