@@ -2439,5 +2439,118 @@
     "image": "/images/blog-w07-09-3-featured.webp",
     "width": 960,
     "height": 600
+  },
+  {
+    "site": 8,
+    "category": "Blocked sinks and showers",
+    "serviceSlug": "blocked-sinks-showers",
+    "photo": "blog-content/week-08/wednesday-9-diagram.svg",
+    "seoTitle": "Manly Strata Shower Waste Backup | Trace the Branch",
+    "description": "Two Manly strata showers back up together? Map the shared waste branch and inspection access before assigning a blockage or repair to one unit.",
+    "imageAlt": "Illustrative decision diagram for shared strata shower waste",
+    "caption": "Illustration: record the flow path and have a licensed professional confirm the cause.",
+    "introduction": "<p>If shower wastes in two Manly strata units back up at the same time, stop using the affected fixtures and ask the manager to map where their branches join. Two symptoms can point toward a shared downstream restriction, but separate local faults are also possible. Record the timing, other affected fixtures and inspection access. A drain specialist can test the route before assigning responsibility or recommending a repair.</p>",
+    "takeaways": [
+      "Pause use of the affected showers and connected fixtures.",
+      "Record whether both units back up at the same time.",
+      "Locate the branch junction and access points on plans or camera footage.",
+      "Keep the fault location separate from assumptions about who pays."
+    ],
+    "faqs": [
+      [
+        "Do two blocked showers prove a shared line fault?",
+        "No. The drainage route and timing need checking."
+      ],
+      [
+        "Should either tenant keep showering?",
+        "Pause use until overflow risk and affected branch are understood."
+      ],
+      [
+        "Can a camera enter a shower waste?",
+        "Access depends on the trap and available inspection opening."
+      ],
+      [
+        "What if a basin also backs up?",
+        "That helps locate where the branches may join."
+      ],
+      [
+        "Who authorises common-property access?",
+        "The strata manager or authorised owners corporation representative."
+      ],
+      [
+        "Does the lower unit cause the blockage?",
+        "Position alone does not establish the fault source."
+      ],
+      [
+        "Could hair block both showers?",
+        "It is possible, but a shared restriction should be investigated."
+      ],
+      [
+        "What does the report need?",
+        "Entry point, direction, distance, finding and limitations."
+      ],
+      [
+        "Will jetting fix a broken junction?",
+        "It may clear debris but cannot repair structural damage."
+      ],
+      [
+        "Who pays for the repair?",
+        "Responsibility depends on the actual location and strata records."
+      ]
+    ],
+    "body": "<h2 id=\"stop-the-backup-and-establish-the-timeline\">Stop the backup and establish the timeline</h2><p>Tell both occupants to stop using the affected showers and any fixture known to feed the same branch. Keep wastewater away from electrical fittings and clean contaminated areas appropriately once flow has stopped. Record which unit noticed the first backup, whether the symptoms appeared together and whether another sink or floor waste is slow. Photograph water levels without removing traps. The sequence is a clue to the shared route; it is not evidence that either occupant caused the obstruction.</p><h2 id=\"trace-each-waste-to-the-junction\">Trace each waste to the junction</h2><p>Obtain the strata drainage plan if available and mark the two showers, nearby basins, floor wastes and accessible inspection points. A shared branch may join in a wall, floor or service area that is not directly below either shower. Do not assume the closest wet patch sits over the blockage. A contractor can test flow and use a camera from a suitable opening. The report should show which sections were inspected and whether the camera reached the suspected junction.</p><h2 id=\"separate-local-traps-from-a-common-restriction\">Separate local traps from a common restriction</h2><p>A single shower trap can collect hair and soap residue. When two units back up together, the common line deserves attention, yet coincidental local restrictions remain possible. Test fixtures in a controlled sequence only after the overflow is contained. If water from one fixture appears in the other, record it. Avoid chemical cleaners, which may remain in a shared line and complicate safe work. A useful diagnosis should name the affected branch, not simply state that both showers were blocked.</p><h2 id=\"commission-a-measured-inspection\">Commission a measured inspection</h2><p>The <a href=\"https://blockeddrainsnorthenbeaches.com.au/services/cctv-drain-inspections\">Manly CCTV drain inspection service</a> can locate accessible restrictions and pipe defects. Ask for the entry point, direction, distance, footage and any section the camera could not view. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licence guidance</a> applies to regulated work. Where the line approaches a public connection, <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">Sydney Water’s blockage guidance</a> helps frame the boundary question. Strata should establish access and authorisation before opening common property.</p><h2 id=\"choose-the-response-after-locating-the-fault\">Choose the response after locating the fault</h2><p>A hair or debris blockage in a local trap may need a different repair from roots, a displaced junction or a damaged shared pipe. Ask whether clearing restored the full flow path and whether a camera showed underlying damage. If pipe repair is proposed, request the measured location, access route, effect on both units and reinstatement scope. Keep the cost-allocation decision with the manager and strata records; a plumber’s finding should describe the fault rather than inventing a legal conclusion.</p><h2 id=\"verify-both-units-before-closing-the-job\">Verify both units before closing the job</h2><p>After clearing or repair, test both showers and any other fixture that shares the branch under ordinary use. Confirm neither waste rises and that no new leak appears at accessible fittings. Keep the camera footage, work order and any updated route sketch for future managers. If one unit still backs up, the contractor may need to revisit a separate local restriction. Documenting both results prevents a partially successful common-line clear from being recorded as a complete fix.</p>",
+    "conclusion": "Two backups make a shared branch worth tracing, but the camera and flow tests must locate the actual fault. Keep responsibility decisions tied to that evidence.",
+    "ctaAnchor": "Manly strata drain camera inspection",
+    "ctaTail": "Tell Blocked Drains Northern Beaches when each shower backed up and which other fixtures were affected.",
+    "check": [
+      "Shared-branch map",
+      "Where do the two shower wastes join, and can the camera reach that junction?"
+    ],
+    "id": "W08-09-2",
+    "title": "A Manly Strata Shower Waste Backs Up in Two Units: Which Branch Needs Inspection?",
+    "slug": "a-manly-strata-shower-waste-backs-up-in-two-units-which-branch-needs-inspection",
+    "date": "2026-12-09",
+    "updatedDate": "2026-12-09",
+    "indexPath": "/drain-advice",
+    "path": "/drain-advice/a-manly-strata-shower-waste-backs-up-in-two-units-which-branch-needs-inspection",
+    "service": "/services/blocked-sinks-showers",
+    "serviceURL": "/services/blocked-sinks-showers",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "stop-the-backup-and-establish-the-timeline",
+        "label": "Stop the backup and establish the timeline"
+      },
+      {
+        "depth": 2,
+        "id": "trace-each-waste-to-the-junction",
+        "label": "Trace each waste to the junction"
+      },
+      {
+        "depth": 2,
+        "id": "separate-local-traps-from-a-common-restriction",
+        "label": "Separate local traps from a common restriction"
+      },
+      {
+        "depth": 2,
+        "id": "commission-a-measured-inspection",
+        "label": "Commission a measured inspection"
+      },
+      {
+        "depth": 2,
+        "id": "choose-the-response-after-locating-the-fault",
+        "label": "Choose the response after locating the fault"
+      },
+      {
+        "depth": 2,
+        "id": "verify-both-units-before-closing-the-job",
+        "label": "Verify both units before closing the job"
+      }
+    ],
+    "words": 847,
+    "image": "/images/blog-w08-09-2-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
