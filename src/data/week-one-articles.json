@@ -2772,5 +2772,118 @@
     "image": "/images/blog-w08-09-3-featured.webp",
     "width": 960,
     "height": 720
+  },
+  {
+    "site": 8,
+    "category": "Strata and commercial drains",
+    "serviceSlug": "strata-commercial-drains",
+    "photo": "blog-content/week-09/monday-9-diagram.svg",
+    "seoTitle": "Brookvale Restaurant Kitchen Drain Backs Up | Inspection",
+    "description": "A Brookvale restaurant kitchen drain backs up at close? Record fixture use, cleaning history and access so the drain inspection locates the cause.",
+    "imageAlt": "Illustrative close-of-service checklist for a commercial kitchen drain",
+    "caption": "Illustration: the timing of a kitchen backup is evidence, not a diagnosis.",
+    "introduction": "<p>A Brookvale restaurant kitchen drain that backs up at closing time may have carried several hours of sink and appliance discharge before anyone noticed. Stop using the affected fixtures, keep staff clear of wastewater and note which outlet rose first. Grease is possible in a commercial kitchen, but the timing alone cannot prove the cause. A drainage specialist should inspect the route and record what was cleared or repaired.</p>",
+    "takeaways": [
+      "Stop use of fixtures feeding the affected line.",
+      "Record the first overflow and which appliances were running.",
+      "Keep cleaning and previous blockage records ready.",
+      "Ask for the restriction location and a normal-flow completion check."
+    ],
+    "faqs": [
+      [
+        "Is grease always the cause?",
+        "No; debris, pipe damage or a shared-line issue are also possible."
+      ],
+      [
+        "Can the kitchen keep operating?",
+        "Follow site hygiene and safety procedures for the affected area."
+      ],
+      [
+        "Should staff use chemical drain cleaner?",
+        "No; it can complicate inspection and does not locate the restriction."
+      ],
+      [
+        "What timing matters?",
+        "Record when the backup began and which fixtures were discharging."
+      ],
+      [
+        "Could another tenancy be involved?",
+        "Yes if the drainage route is shared; plans and access help confirm."
+      ],
+      [
+        "Does trap cleaning fix the pipe?",
+        "Only if the restriction is there; the downstream line may remain blocked."
+      ],
+      [
+        "When is camera footage useful?",
+        "For recurring faults or suspected pipe damage after clearing."
+      ],
+      [
+        "Who coordinates access?",
+        "The operator and building manager should agree on shared areas."
+      ],
+      [
+        "What about contaminated water?",
+        "Keep staff and food away and follow suitable cleanup procedures."
+      ],
+      [
+        "What proves the line is clear?",
+        "A documented flow test through the relevant fixtures and branch."
+      ]
+    ],
+    "body": "<h2 id=\"make-the-service-area-safe\">Make the service area safe</h2><p>Stop using sinks, dishwashers and wash-down points that may feed the backed-up line. Keep wastewater away from food preparation areas and follow the business’s hygiene procedure for the affected zone. Photograph the first overflow point, water level and any nearby floor waste from a safe position. Do not push the water into an outdoor stormwater inlet. Record the time and person who saw it first before a cleanup erases the flow pattern.</p><h2 id=\"reconstruct-the-closing-sequence\">Reconstruct the closing sequence</h2><p>List which sinks and appliances ran in the hour before the backup. A dishwasher discharge, pot sink emptying and floor wash can reveal different responses in a restricted branch. Note whether water rose immediately or after cumulative use. Ask staff about earlier slow drainage or gurgling, but do not treat a single recollection as proof. Give the specialist a simple timeline with fixture locations so the first inspection is directed at the relevant route.</p><h2 id=\"find-shared-access-and-prior-records\">Find shared access and prior records</h2><p>Commercial kitchens may have traps, floor wastes and pipes crossing tenancy or common areas. Gather any drainage plan, earlier jetting invoice, grease trap service record and camera footage. Confirm who can unlock adjacent service spaces. A trap that has been cleaned recently does not rule out a downstream blockage. Likewise, a shared line should not be blamed on another tenancy without locating the restriction. Keep building management involved where access or responsibility may overlap.</p><h2 id=\"inspect-and-clear-the-actual-route\">Inspect and clear the actual route</h2><p>A specialist can assess available entries, choose a clearing method and record the obstruction location. If flow is restored, ask whether the pipe was viewed beyond the restriction and whether damage or remaining deposits were seen. A camera may not give a useful picture through a full blockage until cleaning is complete. Avoid accepting a “fixed” label based only on water disappearing from one sink; the other connected fixtures should also be checked.</p><h2 id=\"scope-repair-from-evidence\">Scope repair from evidence</h2><p>The <a href=\"https://blockeddrainsnorthenbeaches.com.au/services/strata-commercial-drains\">Brookvale strata and commercial drain service</a> can coordinate inspection and clearing. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> applies to regulated work. If a pipe defect is found, request its distance, footage, access plan and proposed business disruption. Separate routine cleaning from a structural repair in the quote. A recurring backup deserves a record of what changed between visits, not repeated cleaning without a fault location.</p><h2 id=\"document-reopening-and-prevention\">Document reopening and prevention</h2><p>Before normal service resumes, test relevant fixtures and confirm that the affected outlet remains at a normal level. Follow appropriate cleaning and food safety procedures for any wastewater contact. Keep the contractor’s finding, footage and test result with maintenance records. If another backup occurs, compare timing, fixtures and water level with this event. That evidence helps distinguish a new restriction from a repair that did not address the whole branch.</p>",
+    "conclusion": "A closing-time backup calls for a fixture timeline and a located drain finding. Record the route, clear it safely and verify flow before routine use resumes.",
+    "ctaAnchor": "Brookvale commercial kitchen drain inspection",
+    "ctaTail": "Tell the team which fixtures ran before backup and who can provide shared-area access.",
+    "check": [
+      "Kitchen incident timeline",
+      "Which outlet rose first, what ran before it, and where is shared access?"
+    ],
+    "id": "W09-09-1",
+    "title": "A Brookvale Restaurant Kitchen Drain Backs Up at Close: What Should the Inspection Cover?",
+    "slug": "a-brookvale-restaurant-kitchen-drain-backs-up-at-close-what-should-the-inspection-cover",
+    "date": "2026-12-14",
+    "updatedDate": "2026-12-14",
+    "indexPath": "/drain-advice",
+    "path": "/drain-advice/a-brookvale-restaurant-kitchen-drain-backs-up-at-close-what-should-the-inspection-cover",
+    "service": "/services/strata-commercial-drains",
+    "serviceURL": "/services/strata-commercial-drains",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "make-the-service-area-safe",
+        "label": "Make the service area safe"
+      },
+      {
+        "depth": 2,
+        "id": "reconstruct-the-closing-sequence",
+        "label": "Reconstruct the closing sequence"
+      },
+      {
+        "depth": 2,
+        "id": "find-shared-access-and-prior-records",
+        "label": "Find shared access and prior records"
+      },
+      {
+        "depth": 2,
+        "id": "inspect-and-clear-the-actual-route",
+        "label": "Inspect and clear the actual route"
+      },
+      {
+        "depth": 2,
+        "id": "scope-repair-from-evidence",
+        "label": "Scope repair from evidence"
+      },
+      {
+        "depth": 2,
+        "id": "document-reopening-and-prevention",
+        "label": "Document reopening and prevention"
+      }
+    ],
+    "words": 805,
+    "image": "/images/blog-w09-09-1-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
