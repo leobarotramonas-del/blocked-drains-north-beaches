@@ -2885,5 +2885,123 @@
     "image": "/images/blog-w09-09-1-featured.webp",
     "width": 960,
     "height": 720
+  },
+  {
+    "site": 8,
+    "category": "Blocked drains",
+    "serviceSlug": "blocked-sewer-drains",
+    "photo": "blog-content/week-09/wednesday-9-diagram.svg",
+    "seoTitle": "Freshwater Outdoor Drain Overflows When Washer Empties | Shared Line?",
+    "description": "A Freshwater outdoor drain rises when the washing machine empties? Map the laundry discharge and shared branch before clearing or repair.",
+    "imageAlt": "Illustrated route from washing machine waste to an outdoor drain",
+    "caption": "Illustration: find the first point that rises when the washer discharges.",
+    "introduction": "<p>If a Freshwater outdoor drain overflows only when the washing machine empties, the discharge may be reaching a restricted shared waste line. The outdoor grate alone does not show where the blockage sits. Stop the washer cycle, note which opening rises first and check whether the laundry sink or another fixture also gurgles. We would map the branch before treating the outdoor drain as the only problem.</p>",
+    "takeaways": [
+      "Stop the washer when water rises outside.",
+      "Record whether the standpipe, sink or outdoor drain overflows first.",
+      "Note which other fixtures gurgle or drain slowly.",
+      "Ask where the restriction was found and how flow was retested."
+    ],
+    "faqs": [
+      [
+        "Is the outdoor grate the blockage?",
+        "It may be, but washer discharge can expose a restriction farther downstream."
+      ],
+      [
+        "Should I run another load to test it?",
+        "No. Repeated discharge can spread wastewater."
+      ],
+      [
+        "Could the laundry sink share the line?",
+        "Yes, depending on the property drainage layout."
+      ],
+      [
+        "Is this stormwater or wastewater?",
+        "A washing machine normally discharges wastewater; the exact pipe route needs confirmation."
+      ],
+      [
+        "Can I pour drain cleaner into the grate?",
+        "Avoid chemicals; they can be unsafe and may not reach the restriction."
+      ],
+      [
+        "What if only the washer triggers it?",
+        "Its rapid discharge may reveal a partly restricted waste branch."
+      ],
+      [
+        "Should I clear leaves from the grate?",
+        "Only from the visible surface if safe, without opening a backed-up line."
+      ],
+      [
+        "Will a camera be needed?",
+        "It may help if blockage recurs or pipe damage is suspected after clearing."
+      ],
+      [
+        "Who is responsible if it is near the street?",
+        "Responsibility depends on the mapped fault location and network boundary."
+      ],
+      [
+        "What proves the repair worked?",
+        "Normal flow during an appropriate discharge test, with no rise at the affected opening."
+      ]
+    ],
+    "body": "<h2 id=\"stop-the-discharge-and-record-the-first-rise\">Stop the discharge and record the first rise</h2><p>Pause the washing machine when water appears outside. Do not run a second cycle simply to confirm the symptom. Photograph the outdoor opening, laundry standpipe and nearby sink from a safe position. Note whether water is soapy, whether the sink level rises and whether a toilet or shower gurgles. Those observations help distinguish a local surface obstruction from a shared wastewater branch that cannot accept the washer’s short, high-volume discharge.</p><h2 id=\"sketch-the-likely-route-without-guessing-a-connection\">Sketch the likely route without guessing a connection</h2><p>Look for a property drainage plan and any visible inspection opening. A grate near the laundry wall may be connected to wastewater, stormwater or a separate surface route; appearance alone is unreliable. We would ask where the washing machine hose empties and which fixture joins downstream before choosing an entry for clearing. Sydney Water’s <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">wastewater blockage guidance</a> explains why the fault location matters for responsibility.</p><h2 id=\"separate-the-first-obstruction-from-the-root-cause\">Separate the first obstruction from the root cause</h2><h3 id=\"visible-surface-debris\">Visible surface debris</h3><p>Leaves on a grate may slow surface water, but they do not explain a washer-linked rise unless the lines actually connect. Remove only loose material from the top if safe.</p><h3 id=\"shared-waste-restriction\">Shared waste restriction</h3><p>If the laundry sink and outdoor opening react together, the branch or main waste run may be restricted. Clearing should be followed by a normal-flow test. Repeated episodes can justify camera inspection for a damaged or poorly graded section.</p><h2 id=\"choose-a-safe-clearing-approach\">Choose a safe clearing approach</h2><p>Keep people away from wastewater and avoid chemical drain cleaners. Tell the drainage specialist whether the water rises only on washer discharge or also during other fixture use. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> requires an appropriate licence or certificate for regulated work. Ask which access point will be used, what section is expected to be cleared and how a failed or incomplete pass will be reported. A wet outdoor grate should not automatically trigger excavation.</p><h2 id=\"confirm-the-route-carries-normal-use\">Confirm the route carries normal use</h2><p>After clearing or repair, ask for an appropriate laundry discharge test while someone watches the affected opening. The sink, standpipe and outdoor drain should not rise or leak. Request the location of the restriction and any camera findings, including uninspected sections. If the overflow returns, note whether the washer load, rainfall or another fixture was involved; that pattern can reveal a different branch or an unresolved downstream restriction.</p>",
+    "conclusion": "The washer-linked timing is the strongest clue, but the shared route must be mapped. Identify the first rising opening, locate the restriction and verify flow with a controlled discharge test.",
+    "ctaAnchor": "Freshwater blocked drain assessment",
+    "ctaTail": "Send a short description of which opening rises first when the washer empties.",
+    "check": [
+      "First overflow",
+      "Which opening rises first, and do any other fixtures react during discharge?"
+    ],
+    "id": "W09-09-2",
+    "title": "A Freshwater Outdoor Drain Overflows When the Washing Machine Empties: Which Line Is Shared?",
+    "slug": "a-freshwater-outdoor-drain-overflows-when-the-washing-machine-empties-which-line-is-shared",
+    "date": "2026-12-16",
+    "updatedDate": "2026-12-16",
+    "indexPath": "/drain-advice",
+    "path": "/drain-advice/a-freshwater-outdoor-drain-overflows-when-the-washing-machine-empties-which-line-is-shared",
+    "service": "/services/blocked-sewer-drains",
+    "serviceURL": "/services/blocked-sewer-drains",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "stop-the-discharge-and-record-the-first-rise",
+        "label": "Stop the discharge and record the first rise"
+      },
+      {
+        "depth": 2,
+        "id": "sketch-the-likely-route-without-guessing-a-connection",
+        "label": "Sketch the likely route without guessing a connection"
+      },
+      {
+        "depth": 2,
+        "id": "separate-the-first-obstruction-from-the-root-cause",
+        "label": "Separate the first obstruction from the root cause"
+      },
+      {
+        "depth": 3,
+        "id": "visible-surface-debris",
+        "label": "Visible surface debris"
+      },
+      {
+        "depth": 3,
+        "id": "shared-waste-restriction",
+        "label": "Shared waste restriction"
+      },
+      {
+        "depth": 2,
+        "id": "choose-a-safe-clearing-approach",
+        "label": "Choose a safe clearing approach"
+      },
+      {
+        "depth": 2,
+        "id": "confirm-the-route-carries-normal-use",
+        "label": "Confirm the route carries normal use"
+      }
+    ],
+    "words": 757,
+    "image": "/images/blog-w09-09-2-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
