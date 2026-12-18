@@ -3003,5 +3003,123 @@
     "image": "/images/blog-w09-09-2-featured.webp",
     "width": 960,
     "height": 720
+  },
+  {
+    "site": 8,
+    "category": "Strata drainage",
+    "serviceSlug": "strata-commercial-drains",
+    "photo": "blog-content/week-09/friday-9-diagram.svg",
+    "seoTitle": "Mona Vale Strata Drains Keep Blocking | Maintenance Records",
+    "description": "Mona Vale strata drains keep blocking after clearing? Build a useful record of location, cause, footage and follow-up actions.",
+    "imageAlt": "Illustrated maintenance record for recurring strata drain blockages",
+    "caption": "Illustration: compare each blockage with the previous location and inspection finding.",
+    "introduction": "<p>A Mona Vale strata drain that blocks again after clearing needs a history, not another vague “blocked drain” entry. Record which fixtures are affected, where the restriction was found and how far the camera reached. We would compare that evidence with the previous visit before recommending another clean or a repair. A maintenance plan should turn recurring symptoms into a located decision and clear responsibility.</p>",
+    "takeaways": [
+      "Log each event with date and affected lots.",
+      "Keep camera entry, direction and measured distance.",
+      "Compare findings after clearing.",
+      "Assign follow-up and authority in the strata record."
+    ],
+    "faqs": [
+      [
+        "Does a repeat blockage prove the pipe is broken?",
+        "No. A recurring obstruction has several possible causes that need evidence."
+      ],
+      [
+        "What should a camera report include?",
+        "Entry point, direction, distance, visible defect and unviewed sections."
+      ],
+      [
+        "Should all residents stop using drains?",
+        "Restrict affected fixtures when wastewater backs up; follow the manager’s advice."
+      ],
+      [
+        "Who stores the footage?",
+        "The strata manager or owners corporation should keep the property record."
+      ],
+      [
+        "Can jetting be repeated indefinitely?",
+        "If recurrence is frequent, compare results and assess the underlying cause."
+      ],
+      [
+        "Does the nearest lot own the problem?",
+        "No. Use pipe location and strata records to assess responsibility."
+      ],
+      [
+        "What if several lots are affected?",
+        "Record each affected connection and investigate the shared route."
+      ],
+      [
+        "How often should a line be inspected?",
+        "Set the interval from actual findings and risk, not an invented universal schedule."
+      ],
+      [
+        "What does a maintenance plan assign?",
+        "The access point, action, owner, review date and escalation trigger."
+      ],
+      [
+        "What should trigger a repair quote?",
+        "A documented defect, repeated fault at a measured point or a condition that cleaning cannot resolve."
+      ]
+    ],
+    "body": "<h2 id=\"create-a-consistent-event-log\">Create a consistent event log</h2><p>For each blockage, note the date, weather if relevant, affected lots and fixtures, first overflow point and action taken. Keep photos and invoices together. “Drain cleared” is not enough to compare with the next event. Ask the contractor to identify the entry used, the line reached and whether normal flow returned. Sydney Water’s <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">wastewater blockage guidance</a> helps determine when the fault may involve its network rather than the private drainage system.</p><h2 id=\"record-the-inspection-limits\">Record the inspection limits</h2><h3 id=\"what-was-seen\">What was seen</h3><p>Keep video with camera direction, metres travelled, junctions, obstruction and any visible defect. A surface mark tied to the footage makes later work easier.</p><h3 id=\"what-was-not-seen\">What was not seen</h3><p>Standing water or a blockage can prevent a full view. Write down where the camera stopped. We would not conclude that the whole line is sound when only one branch was inspected.</p><h2 id=\"compare-clearing-with-recurrence\">Compare clearing with recurrence</h2><p>When the drain blocks again, compare the measured location and symptom pattern. Was the restriction at the same point, did it follow a similar use or rain event, and did the post-clean camera view show a defect? Repeat jetting may be reasonable for a removable obstruction, but a documented damaged section changes the decision toward a repair assessment. Ask what test would disprove the working explanation before spending on another visit.</p><h2 id=\"assign-responsibility-and-approval\">Assign responsibility and approval</h2><p>Use the strata plan and by-laws to identify common property and any affected lot plumbing. NSW <a href=\"https://www.nsw.gov.au/housing-and-construction/strata/living/repairs-and-maintenance\">strata repairs guidance</a> says the owners corporation maintains common property, while details depend on the scheme records. Sydney Water’s <a href=\"https://www.sydneywater.com.au/residential/services/responsibility-for-your-services.html\">service responsibility guidance</a> distinguishes public and private services. A plumber can locate a fault; final legal cost allocation needs the relevant records and authority.</p><h2 id=\"turn-the-record-into-a-maintenance-plan\">Turn the record into a maintenance plan</h2><p>State the next action, who authorises it, access needed, review date and trigger for escalation. If a repair is proposed, request the located defect, pipe material, expected work area and surface reinstatement. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> applies to regulated work. After any repair, keep before-and-after footage and the completion check. The goal is fewer repeated investigations and a decision that the committee can explain to residents.</p>",
+    "conclusion": "A repeat blockage record should show where the problem returned and what changed after clearing. That evidence gives strata a sound basis for the next action.",
+    "ctaAnchor": "Mona Vale strata drain repair planning",
+    "ctaTail": "Send earlier camera reports and the affected-lot timeline to help compare recurrence.",
+    "check": [
+      "Repeat-event record",
+      "Is the new restriction at the same measured point as the last blockage?"
+    ],
+    "id": "W09-09-3",
+    "title": "Mona Vale Strata Drains Keep Blocking After Clearing: What Should a Maintenance Plan Record?",
+    "slug": "mona-vale-strata-drains-keep-blocking-after-clearing-what-should-a-maintenance-plan-record",
+    "date": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "indexPath": "/drain-advice",
+    "path": "/drain-advice/mona-vale-strata-drains-keep-blocking-after-clearing-what-should-a-maintenance-plan-record",
+    "service": "/services/strata-commercial-drains",
+    "serviceURL": "/services/strata-commercial-drains",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "create-a-consistent-event-log",
+        "label": "Create a consistent event log"
+      },
+      {
+        "depth": 2,
+        "id": "record-the-inspection-limits",
+        "label": "Record the inspection limits"
+      },
+      {
+        "depth": 3,
+        "id": "what-was-seen",
+        "label": "What was seen"
+      },
+      {
+        "depth": 3,
+        "id": "what-was-not-seen",
+        "label": "What was not seen"
+      },
+      {
+        "depth": 2,
+        "id": "compare-clearing-with-recurrence",
+        "label": "Compare clearing with recurrence"
+      },
+      {
+        "depth": 2,
+        "id": "assign-responsibility-and-approval",
+        "label": "Assign responsibility and approval"
+      },
+      {
+        "depth": 2,
+        "id": "turn-the-record-into-a-maintenance-plan",
+        "label": "Turn the record into a maintenance plan"
+      }
+    ],
+    "words": 709,
+    "image": "/images/blog-w09-09-3-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
